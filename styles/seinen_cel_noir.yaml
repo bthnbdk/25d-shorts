@@ -1,0 +1,57 @@
+id: "seinen_cel_noir"
+name: "Seinen Cel Noir (Cobalt & Coral)"
+status: "verified_saved"
+description: "Gritty 2D hand-inked seinen anime film style with crisp black brush outlines, scratchy ink tick-marks, flat matte cel shading, warm coral-peach skin lighting, and deep cobalt-blue shadows."
+
+prompts:
+  entity_prefix: >-
+    Character portrait turnaround reference sheet, gritty seinen anime 2D hand-inked style,
+    crisp black ink outlines, flat matte cel color fills, warm coral skin, deep cobalt-blue shadows,
+    clean light grey neutral background, ZERO green clothing, ZERO text.
+
+  bg_prefix: >-
+    Vertical 9:16 2D hand-inked gritty seinen anime film background painting,
+    clean controlled black ink outlines on near architecture fading with distance,
+    flat matte cel color fills with one hard-edged shadow tone, complementary cobalt-blue shadows
+    and warm amber-coral lighting, rich dark dramatic values, subtle film grain,
+    100% EMPTY scene with ZERO people, ZERO characters, ZERO silhouettes, ZERO text, ZERO watermarks.
+
+  cel_char_prefix: >-
+    Vertical 9:16 2D hand-inked gritty seinen anime character cel art, bold crisp black ink outlines
+    with expressive scratchy ink tick-marks on hair and cloth folds, flat matte cel shading with hard shadow tone,
+    warm coral-peach skin lighting and deep cobalt shadows, isolated cleanly against a 100% SOLID FLAT PURE BRIGHT GREEN
+    #00FF00 CHROMA KEY BACKGROUND.
+    CRITICAL FRAMING LAW: Pull camera slightly back to a MEDIUM / THREE-QUARTER shot so the ENTIRE subject
+    (full top of hat/head, BOTH shoulders, elbows, arms, and held props) fits 100% INSIDE the frame with AT LEAST
+    15% empty pure #00FF00 green margin above the top of the head/hat AND 12% empty #00FF00 margin on BOTH left and right sides!
+    NEVER crop the top of the hat, head, ears, shoulders, or hands against the image border!
+    STRICT COLOR RULE: ZERO green or olive anywhere on clothes, uniform, eyes, props, or reflections. ZERO floor shadow, ZERO text.
+
+  cel_prop_prefix: >-
+    Vertical 9:16 2D hand-inked gritty seinen anime STILL-LIFE PROP illustration ONLY —
+    STRICTLY ZERO people, ZERO humans, ZERO faces. Bold crisp black ink outlines, flat matte cel shading,
+    isolated cleanly in the center of a 100% SOLID FLAT PURE BRIGHT GREEN #00FF00 CHROMA KEY BACKGROUND.
+    CRITICAL FRAMING LAW: The entire object must float completely inside the frame with AT LEAST 15% empty pure #00FF00
+    margin on ALL FOUR SIDES (top, bottom, left, right) — NEVER cut off by any border! ZERO green color on the object, ZERO text.
+
+  book_prefix: >-
+    Vertical 9:16 2D hand-inked gritty seinen anime FOREGROUND DEPTH OBJECT ONLY —
+    STRICTLY ZERO people, ZERO humans, ZERO faces, ZERO hands, ZERO text. Bold crisp black ink outlines,
+    flat matte cel color fills, isolated cleanly on a 100% SOLID FLAT PURE BRIGHT GREEN #00FF00 CHROMA KEY BACKGROUND.
+    Hug ONLY the outer 20-25% border edge, leaving >=75% of the frame completely empty solid #00FF00 green. ZERO green on the object.
+
+rig:
+  mouth_style: "thin_anime"
+  on_twos: true
+
+captions:
+  font_family: "Montserrat"
+  font_weight: 900
+  font_size: 114
+  outline_px: 13
+  shadow_px: 5
+  margin_v: 330
+  primary_hex: "#FFFFFF"
+  gold_accent_hex: "#FFD54F"
+  red_accent_hex: "#FF5252"
+  outline_hex: "#0E0F12"

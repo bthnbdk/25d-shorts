@@ -1,0 +1,63 @@
+# =============================================================================
+# 25d-shorts — Machine-Readable Viral 2.5D Shorts Rules (v1.0 Locked)
+# Zero Video-AI | Pure Image True-Cel Multiplane | 1080x1920 Vertical 9:16
+# =============================================================================
+
+version: "1.0"
+status: "locked_production_standard"
+
+rules:
+  R01_ZERO_VIDEO_AI_PURE_IMAGE_ANIMATION:
+    severity: critical
+    summary: "Never use video generation models (HappyWan/Seedance/Veo/Kling). Animate 100% from layered True-Cel images + deterministic Python/OpenCV."
+
+  R02_TRUE_CEL_ZERO_DOUBLE_LAYER_ZERO_LIQUIFY:
+    severity: critical
+    summary: "Separate 100% empty 9:16 haikei BGs + #00FF00 RGBA character/prop cels + #00FF00 pre-blurred BOOK FGs + 24fps VFX. Zero liquify, zero Telea cutouts."
+
+  R03_FULL_UNCLIPPED_CEL_FRAMING:
+    severity: critical
+    summary: "Every #00FF00 foreground cel MUST fit completely inside the canvas with >=15% top headroom & >=12% left/right green margin — NEVER crop hats, heads, or arms."
+    require:
+      - "Include explicit headroom & side-margin framing law in every #00FF00 cel prompt."
+      - "Always run shorts_engine.true_cel.analyze_cel_edges() + clamp_cel_for_edges() at render time so no border-touching edge can ever slide into view."
+
+  R04_MINIMUM_BUST_REUSE:
+    severity: high
+    summary: "Leverage fast/free image generation (e.g. Google Flow Nano Banana 2.1) to generate unique custom cels (~20-25+ per 90s Short) instead of recycling the same character bust."
+
+  R05_CHROMA_KEY_WARDROBE_GUARD:
+    severity: critical
+    summary: "Strictly forbid green/olive/teal hues in character outfits, uniforms, armor, props, or rim lights on #00FF00 plates."
+
+  R06_ZERO_REUPLOAD_PERSISTENT_FLOW:
+    severity: critical
+    summary: "When using Google Flow (gflow-cli), use ONE persistent FlowApiClient session + reusable Flow Character Entities (reference_entities, refs=(), ref_paths=())."
+
+  R07_VIRAL_STORY_AND_HOOK_FORMULA:
+    severity: critical
+    summary: "True story (2+ sources), 85-105s (230-290 words @ 160-185 wpm), word 1 at 0.00s, Hook <=15 words present tense no name, 1 comic beat at 40-60s, twist closer ending <=1s after last word."
+
+  R08_KINETIC_2_SECOND_CUT_RHYTHM:
+    severity: high
+    summary: "35-45 dynamic cuts (~1.8-2.4s avg), zero static frames: gentle character parallax + strong BG/BOOK sweep + 6-frame directional Whip-Pans + Crash Zooms + Crane-Ups."
+
+  R09_SCENE_MATCHED_24FPS_VFX:
+    severity: high
+    summary: "Layer procedural 24fps atmospheric VFX matched to story beats: rain, drifting fog, smoke+embers, golden sunbeams+dust, metallic shining, shock lines, animated map pins."
+
+  R10_CRISP_NON_THEATRICAL_VOICE_AND_STOPDOWNS:
+    severity: critical
+    summary: "Brisk natural storyteller cadence (160-185 wpm), zero slow theatrical stage tirades, zero accidental whispers, pauses trimmed <=0.30s except 0.65-0.80s music stop-downs before punchlines."
+
+  R11_FRAME_SYNCED_SFX_AND_BROADCAST_MASTER:
+    severity: critical
+    summary: ">=75% of cuts carry frame-synced transition/foley SFX (whoosh peaking on cut, stab, boom, riser, pop, sparkle), active ducked score with 1-3 stop-downs, mastered -16.0 LUFS / -1.0 dBTP, 0 clipped samples."
+
+  R12_ROTATED_AND_PADDED_68PT_LIPSYNC:
+    severity: high
+    summary: "Run 68-pt 2DFAN4 on keyed RGBA cels over flat neutral grey (188,188,188), with padded-border fallback for ECU faces and rotated fallback for tilted faces. Render zero-warp 6-viseme mouths on-twos."
+
+  R13_MANDATORY_4_GATE_VISUAL_QA:
+    severity: critical
+    summary: "Always inspect bgs_qa.jpg, cels_qa.jpg (0 green halo, 0 cropped hats), lipsync_qa.jpg (0 mouth overflow), and burned_captions_qa.jpg (0 BOOK eye-overlap, crisp readable typography) before delivery."

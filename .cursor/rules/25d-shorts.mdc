@@ -1,0 +1,12 @@
+---
+description: Universal rules for 25d-shorts pure-image True-Cel viral Shorts engine
+globs:
+  - "**/*"
+alwaysApply: true
+---
+
+Follow `RULES_CHECKLIST.md`, `PRODUCTION_RULES.yaml`, and `AGENTS.md`:
+1. ZERO video-AI models — animate 100% from layered True-Cel images + deterministic Python/OpenCV.
+2. Enforce `R03_FULL_UNCLIPPED_CEL_FRAMING` (>=15% top headroom, >=12% side green margin) + `clamp_cel_for_edges()`.
+3. Load verified art styles from `styles/*.yaml` (`seinen_cel_noir` default).
+4. Inspect all 4 QA sheets (`bgs_qa.jpg`, `cels_qa.jpg`, `lipsync_qa.jpg`, `burned_captions_qa.jpg`) and run `pytest -v`.
